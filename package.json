@@ -99,7 +99,7 @@
     "tsyringe": "^4.10.0",
     "uuid": "^13.0.0",
     "ws": "^8.21.3",
-    "yargs": "^17.7.2"
+    "yargs": "^18.2.0"
   },
   "devDependencies": {
     "@changesets/changelog-github": "0.7.0",
