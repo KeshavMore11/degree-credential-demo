@@ -90,7 +90,7 @@
     "jsonwebtoken": "^9.0.2",
     "nats": "^2.29.3",
     "node-cron": "^4.6.0",
-    "node-fetch": "2",
+    "node-fetch": "3",
     "patch-package": "^8.0.1",
     "reflect-metadata": "^0.2.2",
     "swagger-ui-express": "^4.4.0",
